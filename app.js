@@ -5,7 +5,7 @@
   var ACCENT = '#FFD23F', HOODIE = '#6F8FAA', SKIN = '#B9784A'; // faded whale-blue sweatshirt
   var BOOKING_URL = 'https://calendly.com/clinton-strickland3/30min'; // paste a Calendly or Google booking link here; until then the button opens a prefilled email
   var VCARD = 'clintonstrickland.vcf';
-  var CLIFFHANGER_BETA = ''; // public beta link; the PLAY THE BETA button appears once this is set
+  var CLIFFHANGER_BETA = 'cliffhanger/'; // public beta link; the PLAY THE BETA button appears once this is set
   // Real quotes only. Each: { q: 'quote', name: 'Full Name', role: 'Title, Company' }. The REVIEWS stage appears once this has entries.
   var REVIEWS = [];
   var GLOW = ACCENT + '59';
@@ -50,7 +50,7 @@
 
   // What I'm working on right now. status: short arcade tag; col: tag color; app: optional stage to jump to.
   var NOW = [
-    { t: 'Cliffhanger', status: 'PUBLIC BETA', col: '#FF2E88', d: 'My microdrama company and its app: short, binge-able drama series made for your phone. The public beta is landing right here soon.', href: CLIFFHANGER_BETA, cta: 'PLAY THE BETA' },
+    { t: 'Cliffhanger', status: 'PUBLIC BETA', col: '#FF2E88', d: 'My microdrama company and its app: short, binge-able drama series made for your phone. Watch the public beta in your browser, with a Mac app on the way.', href: CLIFFHANGER_BETA, cta: 'PLAY THE BETA' },
     { t: 'Ironline Planning Co.', status: 'ACTIVE', col: '#39FF88', d: 'Owner’s-side planning, scheduling and project controls for data center, advanced manufacturing and industrial work.' },
     { t: 'Campus A research', status: 'IN PROGRESS', col: '#2EE6FF', d: 'An integrated master schedule and Monte Carlo risk model for a hypothetical 400 MW AI campus.', app: 'lab' },
     { t: 'Learning guitar', status: 'LEVELING UP', col: '#FFD23F', d: 'Teaching myself guitar, one chord at a time. Yes, that’s what I was searching for in the arcade.' },
@@ -82,7 +82,7 @@
   if (REVIEWS.length) APPS.push({ id: 'reviews', n: '07', label: 'REVIEWS', col: '#FFD23F' });
 
   var NOTIFS = [
-    { from: 'NOW PLAYING \u00b7 CLIFFHANGER', text: 'My microdrama app. Public beta landing here soon.', app: 'now', n: '00', col: '#7CFFCB' },
+    { from: 'NOW PLAYING \u00b7 CLIFFHANGER', text: 'My microdrama app. The public beta is live: watch now.', app: 'now', n: '00', col: '#7CFFCB' },
     { from: 'NEW HIGH SCORE · CAMPUS C', text: 'Handed over 4 weeks ahead of the approved baseline.', app: 'work', n: '02', col: '#2EE6FF' },
     { from: 'COMEBACK · CAMPUS B', text: '206 days late at takeover. Delivered 126 days ahead of that forecast.', app: 'work', n: '02', col: '#2EE6FF' },
     { from: 'COST CONTROL · CAMPUS B', text: 'Overrun held to $630K against a ~$1.2M forecast.', app: 'work', n: '02', col: '#2EE6FF' },
