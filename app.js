@@ -56,9 +56,9 @@
   // The offer ladder, shown as arcade levels. Prices confirmed November 20, 2026.
   var LEVELS = [
     { lv: 'LV1', tag: 'START HERE', name: 'Growth & Content Audit', short: 'Audit', term: '3 weeks', len: '3 weeks', price: 'From $7,500', col: '#FFD23F',
-      d: 'We review your channels, content, funnel and measurement, then hand you a ranked list of what to fix and a 90-day test plan. Fixed fee, credited toward any retainer signed within 60 days.' },
+      d: 'I review your channels, content, funnel and measurement, then hand you a ranked list of what to fix and a 90-day test plan. Fixed fee, credited toward any retainer signed within 60 days.' },
     { lv: 'LV2', tag: 'BUILD THE ENGINE', name: 'Content Engine Sprint', short: 'Sprint', term: '6 to 8 weeks', len: '6 to 8 weeks', price: 'From $15,000', col: '#2EE6FF',
-      d: 'We find the format that already works in your space, lock its structure, and build your weekly cadence: one long piece, short posts and a short video, every week, judged by pipeline, not likes.' },
+      d: 'I find the format that already works in your space, lock its structure, and build your weekly cadence: one long piece, short posts and a short video, every week, judged by pipeline, not likes.' },
     { lv: 'LV3', tag: 'MAKE THE SHOW', name: 'Short-form & Microdrama Production', short: 'Production', term: 'per series', len: 'Per series of 10 to 20 episodes', price: 'From $25,000', col: '#FF2E88',
       d: 'Vertical short-form and episodic microdrama series made for phones, written to end every episode on a hook. Produced by the studio behind Cliffhanger.' },
     { lv: 'LV4', tag: 'SCALE WHAT WORKS', name: 'Hypergrowth Retainer', short: 'Retainer', len: 'Monthly · 3-month minimum', price: 'From $10,000/mo', col: '#39FF88',
@@ -69,20 +69,20 @@
 
   var APPS = [
     { id: 'pitch', n: '01', label: 'THE PITCH', col: ACCENT, title: 'Growth you can see coming.',
-      body: COMPANY + ' is a hypergrowth and content studio founded by Clinton Strickland. Most brands don’t have a content problem; they have a system problem. We start with a fixed-fee audit that finds where your growth is leaking, then build the engine that fixes it: a repeatable format, a weekly cadence, short-form and microdrama series, and measurement that judges every post by pipeline, not likes.',
+      body: COMPANY + ' is a hypergrowth and content studio founded by Clinton Strickland. Most brands don’t have a content problem; they have a system problem. I start with a fixed-fee audit that finds where your growth is leaking, then build the engine that fixes it: a repeatable format, a weekly cadence, short-form and microdrama series, and measurement that judges every post by pipeline, not likes.',
       rows: [{ t: 'Prove what works before you scale it.' }, { t: 'Copy the structure, change the story.' }, { t: 'Packaging is half the work: the hook decides whether anyone sees the rest.' }, { t: 'Judge content like media: by what it moves.' }, { t: 'Founder-led: you work with Clinton directly.' }] },
     { id: 'levels', n: '02', label: 'LEVELS', col: '#2EE6FF' },
-    { id: 'fit', n: '03', label: 'WHO WE HELP', col: '#39FF88', title: 'Who we play for',
-      body: 'We do our best work where one person can say yes, the product already works, and the next step is getting seen by the right people, fast.',
+    { id: 'fit', n: '03', label: 'WHO I HELP', col: '#39FF88', title: 'Who I play for',
+      body: 'I do my best work where one person can say yes, the product already works, and the next step is getting seen by the right people, fast.',
       rows: [{ t: 'Founder-led startups and consumer brands with a product people love and no content engine yet' }, { t: 'Creators and personalities turning an audience into a business' }, { t: 'Local and multi-location businesses that need to be seen in their market' }, { t: 'Agencies whose clients want short-form video and have no one to make it' }] },
     { id: 'how', n: '04', label: 'HOW IT WORKS', col: '#FF2E88' },
     { id: 'proof', n: '05', label: 'PROOF', col: '#FF8A3D', title: 'Proof, built in public',
-      body: 'We’re new, so we show our work instead of a logo wall. Every result we publish will be measured and signed off by the client.',
-      rows: [{ t: 'Cliffhanger — our own microdrama studio and app, in public beta. The same playbook we sell, run on ourselves.' }, { t: 'Founding clients — a few first audits at a founding rate, in exchange for a named case study.' }, { t: 'Case studies will appear here as founding clients finish their audits.' }] },
+      body: 'I’m new to this game, so I show my work instead of a logo wall. Every result I publish will be measured and signed off by the client.',
+      rows: [{ t: 'Cliffhanger — my own microdrama studio and app, in public beta. The same playbook I sell, run on myself.' }, { t: 'Founding clients — a few first audits at a founding rate, in exchange for a named case study.' }, { t: 'Case studies will appear here as founding clients finish their audits.' }] },
     { id: 'check', n: '06', label: 'HEALTH CHECK', col: '#FFD23F' },
     { id: 'contact', n: '07', label: 'CONTACT', col: '#A78BFA', title: 'Let’s grow something.',
-      body: 'Book a 30-minute call. We’ll ask about your goals, your numbers and what you’ve already tried, and tell you honestly whether we’re the right fit.',
-      rows: [{ t: 'Book a 30-minute call', href: CALL }, { t: 'Take the free Growth & Content Health Check', href: CHECK }, { t: EMAIL, href: 'mailto:' + EMAIL }, { t: 'Add Clinton to your contacts', href: VCARD }, { t: 'linkedin.com/in/csiii', href: LINKEDIN }, { t: 'Know someone who needs this? Send them our way. Referrals are how we grow too.' }, { t: 'Port St. Lucie, FL · working with clients everywhere' }] }
+      body: 'Book a 30-minute call. I’ll ask about your goals, your numbers and what you’ve already tried, and tell you honestly whether I’m the right fit.',
+      rows: [{ t: 'Book a 30-minute call', href: CALL }, { t: 'Take the free Growth & Content Health Check', href: CHECK }, { t: EMAIL, href: 'mailto:' + EMAIL }, { t: 'Add Clinton to your contacts', href: VCARD }, { t: 'linkedin.com/in/csiii', href: LINKEDIN }, { t: 'Know someone who needs this? Send them my way. Referrals are how I grow too.' }, { t: 'Port St. Lucie, FL · working with clients everywhere' }] }
   ];
   APPS.push({ id: 'prizes', n: '08', label: 'PRIZE COUNTER', col: '#39FF88' });
   if (REVIEWS.length) APPS.push({ id: 'reviews', n: '09', label: 'REVIEWS', col: '#FFD23F' });
@@ -91,7 +91,7 @@
   var NOT_FIT = ['You want likes, not customers', 'No one owns the outcome on your side', 'You need the cheapest posting service in town'];
   var STEPS = [
     { t: 'First call', len: '30 min', d: 'Your goals, your numbers, what you’ve tried and what changes in the next two quarters.' },
-    { t: 'Data look', len: '1 week', d: 'Read-only access to your analytics and channels. We come back with three specific observations.' },
+    { t: 'Data look', len: '1 week', d: 'Read-only access to your analytics and channels. I come back with three specific observations.' },
     { t: 'Proposal', len: 'Same week', d: 'One page: the problem in your words, the scope, the price, and what a good outcome looks like.' },
     { t: 'Audit', len: '3 weeks', d: 'A 20-minute check-in every week, so the readout has no surprises.' },
     { t: 'Readout', len: '1 meeting', d: 'Ranked fixes, a 90-day test plan, and the next step on the last page.' },
@@ -101,7 +101,7 @@
   var NOTIFS = [
     { from: 'NOW BOOKING · JANUARY 2027', text: 'Founding-client audits are open. Start at Level 1.', app: 'levels', n: '02', col: '#2EE6FF' },
     { from: 'FREE · 10 QUESTIONS', text: 'How healthy is your growth and content engine?', app: 'check', n: '06', col: '#FFD23F' },
-    { from: 'OUR STUDIO · CLIFFHANGER', text: 'Our microdrama studio and app, in public beta.', app: 'proof', n: '05', col: '#FF8A3D' }
+    { from: 'MY STUDIO · CLIFFHANGER', text: 'My microdrama studio and app, in public beta.', app: 'proof', n: '05', col: '#FF8A3D' }
   ];
   REVIEWS.slice(0, 2).forEach(function (r, i) {
     var short = r.q.length > 90 ? r.q.slice(0, 87).replace(/\s+\S*$/, '') + '…' : r.q;
@@ -303,7 +303,7 @@
       h.push('<div class="abs t-fade" data-el="hud" style="left:0;top:70px;width:1280px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center">');
       h.push('<div style="' + chipBox + ';font-size:13px">' + dot + 'Now booking founding clients · January 2027</div>');
       h.push('<h1 class="px" style="margin:0;font-size:34px;line-height:1.3;color:#FF7AB8;text-shadow:0 0 6px rgba(255,46,136,.9),0 0 24px rgba(255,46,136,.6)">LEVEL UP YOUR GROWTH</h1>');
-      h.push('<p style="margin:0;max-width:600px;font-size:17px;line-height:1.45;color:#D9D2EA">' + esc(COMPANY) + ' is a hypergrowth and content studio founded by Clinton Strickland. Press start to step inside and see how we play.</p>');
+      h.push('<p style="margin:0;max-width:600px;font-size:17px;line-height:1.45;color:#D9D2EA">' + esc(COMPANY) + ' is a hypergrowth and content studio founded by Clinton Strickland. Press start to step inside and see how I play.</p>');
       h.push('<div style="display:flex;align-items:center;gap:14px">' + startBtn(13) + sideBtn(CALL, 'BOOK A CALL', '#2EE6FF', ICON.cal, CALL_EXT, 11, 52) + sideBtn(CHECK, 'FREE HEALTH CHECK', '#FF2E88', ICON.check16, false, 11, 52) + '</div>');
       h.push('</div>');
     }
@@ -483,7 +483,7 @@
     return g.replace(/<\/ul><\/div>$/, '</ul>' + list('GOOD TIME TO CALL', FIT_TRIGGERS, '#39FF88') + list('NOT A FIT', NOT_FIT, '#FFB08A') + '</div>');
   }
   function checkHTML() {
-    return holoWrap('06', 'HEALTH CHECK', '#FFD23F', 'FREE HEALTH CHECK', 'Ten quick questions about your strategy, content, distribution, measurement and conversion. You get a score, your weakest area and the level we’d start you on. Your answers stay on your device.') +
+    return holoWrap('06', 'HEALTH CHECK', '#FFD23F', 'FREE HEALTH CHECK', 'Ten quick questions about your strategy, content, distribution, measurement and conversion. You get a score, your weakest area and the level I’d start you on. Your answers stay on your device.') +
       '<a href="' + CHECK + '" style="align-self:flex-start;display:flex;align-items:center;min-height:48px;padding:0 18px;border-radius:6px;background:#FFD23F;color:#0B0614;font-family:var(--pixel);font-size:11px;text-decoration:none">▶ START THE CHECK</a>' +
       '<p class="mono" style="margin:0;font-size:12px;color:#A79FBF">About 2 minutes · no sign-up</p></div>';
   }
