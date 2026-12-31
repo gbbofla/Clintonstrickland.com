@@ -50,7 +50,7 @@
   ];
 
   // ---- Company content. The company name lives in ONE place: COMPANY. ----
-  var COMPANY = '[COMPANY NAME]';
+  var COMPANY = 'Overclock Growth';
   var CHECK = 'health-check.html';
 
   // The offer ladder, shown as arcade levels. Prices confirmed November 20, 2026.
